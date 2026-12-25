@@ -16,6 +16,11 @@ return {
     highlights = {
       init = { -- this table overrides highlights in all themes
         -- Normal = { bg = "#000000" },
+        StatusLine = { bg = "#161b22", fg = "#e6edf3" },
+        StatusLineNC = { bg = "#0d1117", fg = "#8b949e" },
+        NormalFloat = { bg = "#161b22", fg = "#e6edf3" },
+        FloatBorder = { fg = "#58a6ff", bg = "#161b22" },
+        FloatTitle = { fg = "#79c0ff", bg = "#161b22", bold = true },
       },
       astrodark = { -- a table of overrides/changes when applying the astrotheme theme
         -- Normal = { bg = "#000000" },
