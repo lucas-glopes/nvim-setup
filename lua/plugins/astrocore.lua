@@ -80,6 +80,18 @@ return {
         -- setting a mapping to false will disable it
         -- ["<C-S>"] = false,
       },
+    autocmds = {
+      open_neotree = {
+        {
+          event = "VimEnter",
+          desc = "Open neo-tree on startup.",
+          callback = function()
+            vim.schedule(function()
+              if vim.fn.exists ":Neotree" == 2 then vim.cmd "Neotree show" end
+            end)
+          end,
+        },
+      },
     },
   },
 }
