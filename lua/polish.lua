@@ -15,3 +15,13 @@ if vim.g.neovide then
 
   -- Disable cursor trail
   vim.g.neovide_cursor_trail_size = 0
+
+  -- system clipboard
+  vim.opt.clipboard = "unnamedplus"
+
+  -- paste shortcuts
+  vim.keymap.set("n", "<C-S-v>", '"+p', { desc = "Paste from system clipboard" })
+  vim.keymap.set({ "i", "c" }, "<C-S-v>", "<C-r>+", { desc = "Paste from system clipboard" })
+  vim.keymap.set("c", "<C-v>", "<C-r>+", { desc = "Paste in cmdline" })
+  vim.keymap.set("t", "<C-S-v>", [[<C-\><C-n>"+pi]], { desc = "Paste from system clipboard in terminal" })
+end
